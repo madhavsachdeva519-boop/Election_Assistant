@@ -6,6 +6,9 @@
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
 ![Groq](https://img.shields.io/badge/AI-Groq%20Llama%203.3-orange)
 ![License](https://img.shields.io/badge/License-Educational-green)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-election--assistant.vercel.app-brightgreen?logo=vercel&logoColor=white)](https://election-assistant-kappa.vercel.app/)
+
+> 🌐 **Live App:** [https://election-assistant-kappa.vercel.app/](https://election-assistant-kappa.vercel.app/)
 
 ---
 
