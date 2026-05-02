@@ -1,0 +1,174 @@
+/* ─── Reset & Base ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  background: #f0f4ff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #0f172a;
+}
+
+button {
+  font-family: 'Nunito Sans', sans-serif;
+  cursor: pointer;
+}
+
+textarea, input {
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+button:focus,
+textarea:focus,
+input:focus {
+  outline: none;
+}
+
+/* ─── CSS Variables ─── */
+:root {
+  --orange-start: #f97316;
+  --orange-end:   #f59e0b;
+  --navy:         #0d1b3e;
+  --navy-mid:     #162040;
+  --card-bg:      #ffffff;
+  --card-border:  #e8edf7;
+  --surface:      #f5f7ff;
+  --text-primary: #0f172a;
+  --text-muted:   #64748b;
+  --text-faint:   #94a3b8;
+  --radius-xl:    22px;
+  --radius-lg:    16px;
+  --radius-md:    12px;
+  --shadow-sm:    0 2px 8px rgba(15,23,42,.06);
+  --shadow-md:    0 4px 20px rgba(15,23,42,.10);
+  --shadow-lg:    0 8px 40px rgba(15,23,42,.14);
+}
+
+/* ─── Custom Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #dde3f0;
+  border-radius: 100px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c4cde0;
+}
+
+/* ─── Animations ─── */
+@keyframes bounce {
+  0%, 80%, 100% { transform: translateY(0); }
+  40%            { transform: translateY(-6px); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes popIn {
+  0%   { opacity: 0; transform: scale(.88); }
+  70%  { transform: scale(1.03); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes typingDot {
+  0%, 60%, 100% { transform: translateY(0);   opacity: .4; }
+  30%           { transform: translateY(-6px); opacity: 1;  }
+}
+
+@keyframes sidebarGlow {
+  0%, 100% { opacity: .6; }
+  50%       { opacity: 1; }
+}
+
+/* ─── Utility classes ─── */
+.fade-in    { animation: fadeInUp 0.35s ease both; }
+.pop-in     { animation: popIn   0.35s ease both; }
+.slide-left { animation: slideInLeft 0.3s ease both; }
+
+.sora {
+  font-family: 'Sora', sans-serif;
+}
+
+/* ─── Glass card ─── */
+.glass-card {
+  background: rgba(255,255,255,.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,.6);
+  box-shadow: var(--shadow-md);
+}
+
+/* ─── Gradient text ─── */
+.gradient-text {
+  background: linear-gradient(135deg, var(--orange-start), var(--orange-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ─── Orange gradient button ─── */
+.btn-gradient {
+  background: linear-gradient(135deg, var(--orange-start), var(--orange-end));
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-lg);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s ease;
+  box-shadow: 0 4px 14px #f9731640;
+}
+.btn-gradient:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px #f9731660;
+}
+.btn-gradient:active {
+  transform: translateY(0);
+}
